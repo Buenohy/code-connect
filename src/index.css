@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Prompt;
+  background-color: #00090e;
+  color: #E1E1E1;
+}
